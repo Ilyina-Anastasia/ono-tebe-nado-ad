@@ -1,1 +1,1 @@
-https://github.com/Ilyina-Anastasia/ono-tebe-nado-ad
+GitHub: https://github.com/Ilyina-Anastasia/ono-tebe-nado-ad
